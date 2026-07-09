@@ -141,25 +141,40 @@
   </tr>
 </table>
 
-## GitHub Activity
+## Current Focus
 
-<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>Reliable RAG</b><br>
+      Retrieval quality, grounding, evaluation, and response validation.
+    </td>
+    <td align="center" width="33%">
+      <b>Production ML</b><br>
+      FastAPI services, Dockerized deployment, monitoring, and release automation.
+    </td>
+    <td align="center" width="33%">
+      <b>Applied NLP</b><br>
+      Transformers, semantic search, document intelligence, and healthcare text workflows.
+    </td>
+  </tr>
+</table>
 
-<img src="https://github-readme-stats.vercel.app/api?username=gayathrinaiduanisetty&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Gayathri Anisetty GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayathrinaiduanisetty&layout=compact&theme=github_dark&hide_border=true" alt="Gayathri Anisetty top languages" height="160" />
+## Education and Contact
 
-</div>
-
-## Education
-
-<b>Master of Science</b>, Cleveland State University
-
-## Connect
-
-<div align="center">
-
-[Portfolio](https://gayathrianisetty.com) | [LinkedIn](https://www.linkedin.com/in/gayathri-anisetty-315559229/) | [Email](mailto:anisettygayathri302@gmail.com)
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Education</b><br>
+      Master of Science, Cleveland State University
+    </td>
+    <td width="50%" valign="top">
+      <b>Connect</b><br>
+      <a href="https://gayathrianisetty.com">Portfolio</a> ·
+      <a href="https://www.linkedin.com/in/gayathri-anisetty-315559229/">LinkedIn</a> ·
+      <a href="mailto:anisettygayathri302@gmail.com">Email</a>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:2563EB,100:0D1117&height=90&section=footer" alt="" width="100%" />
